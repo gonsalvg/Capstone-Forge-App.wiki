@@ -1,3 +1,15 @@
-## Week 1 update
+## Week 3 Blogs
+
+### Shawn Cross
 
 This week we were able to get in contact with our client Patti and have a couple of conference calls with her. After the first call we began to come up with problems that we might be able to solve using the Forge Api's. During the second call we met with Patti and Jim Qaunci and went over the list of ideas we had come up with during the week. During that call we were able to begin narrowing down what it is we were going to be doing for our project. One of the biggest problems that we have encountered so far was not really knowing what it was that we would be doing for this project. We were also having trouble trying to figure out problems that we could solve using the forge API technology. For next week we will be finishing up our problem statement to be signed and starting to on the next step of the project.
+
+### Griffin Gonsalves
+
+This week, our group convened and tried to formulate some new ideas and talk about problems we could potentially solve with the Forge API. We spent a few hours each on a concise list that we were able to get feedback on from our sponsor, Patti Vrobel along with Jim Quanci who is working on the Forge API. We communicated through conference calls on Monday and Friday.
+
+After getting acquainted we discussed some of our ideas and what would be best for the project as a whole. Jim brought in(via web) a couple of interesting projects from engineers at Autodesk to show us. From this we could see a demonstration of a creative application of the API, which was very useful to us as trying to narrow down and define our project has been the most significant challenge so far. One such solution would be to use a Virtual Reality, or Augmented Reality hardware solution to be able to make a 3D model viewer for one or more of these headsets. We liked the idea, and are planning on potentially making a draft of the plan. Moving into next week we hope to complete our project statement draft and abstract draft early in the week, and finalize our initial goals.
+
+### Paul Kwak
+
+This week we had two meetings with our client, Patti. In the first meeting on Monday, we introduced ourselves and then began the talks on clarifying our project. The description of the project was 100% what they wanted, literally anything utilizing the Forge API. After clarifying that we got some logistics issues solved, reports about how to convey our experiences using Forge. After the meeting we had a new goal of coming up with ideas about how we could use Forge API and make our project. We reconvened on Friday this time with Jim, who helped us narrow down our ideas or informed us of their difficulty. In the end he showed us a previous hackathon project that allowed for the upload of 3D models. Then presented the idea of being able to increase or decrease the detail of the models to allow lower end virtual reality to use less graphical power. Or for higher end VR devices to display models in higher quality thus fully utilizing the full power of a higher end VR device. Next week we need to finish out our problem statement and begin understanding the hackathon project as well as the Forge API.
