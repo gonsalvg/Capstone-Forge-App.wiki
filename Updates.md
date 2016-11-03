@@ -6,5 +6,7 @@
 
 ### [Week 4](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Week-4-Blogs)
 
-
 ### [Week 5](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Week-5-Blogs)
+
+### [Week 6](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Week-6-Blogs)
+   
