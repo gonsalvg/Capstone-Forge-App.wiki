@@ -12,4 +12,4 @@
    
 ### [Week 7](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Week-7-Blogs)
    
-### [Week 7](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Week-8-Blogs)
+### [Week 8](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Week-8-Blogs)
