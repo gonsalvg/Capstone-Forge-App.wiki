@@ -4,4 +4,7 @@ With the holiday this week was not as productive as I had hoped it would have be
 
 ###Griffin Gonsalves
 
+Last week felt very short due to traveling for the holiday, but I was glad we were able to make some progress on the design document. I was able to help from home with a few early diagrams and component sketches of the project. Me and Shawn were able to go over the IEEE 1030 specification and saw that there were many different examples of diagrams and graphs we could potentially use, and we are still trying to nail that down. UML diagrams seem to be the most understood, so I expect we will use one in some capacity. Hopefully by early next week we will have narrowed our design down so we may flesh out the design of the project using the diagrams. This coming week we will be working hard to complete the document and begin work on the progress report for the term. 
+
+
 ###Paul Kwak
