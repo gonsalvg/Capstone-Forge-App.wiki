@@ -8,3 +8,4 @@ Last week felt very short due to traveling for the holiday, but I was glad we we
 
 
 ###Paul Kwak
+After finishing out our requirements document, we all left for the holidays a bit early. During this time I went through the IEEE document for our Software Design . I put work into the general sections and also wrote some summaries so that I could share my interpretations of the IEEE standard to the group. Because of the nature of the document talking about its self in the way that the document is to be written its just so difficult to properly understand certain sections. At the moment we interpret design view as the low level explanation for a design choice, while the high level is the design viewpoint. Next week we plan on finishing the design document so we don't have to fall behind. While we are aiming to get all the content done by the deadline. We may have to ask for a extension on the signature as we want Patti to be able to verify the content of our SDD.
