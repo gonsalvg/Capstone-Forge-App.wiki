@@ -2,6 +2,8 @@
 
 ### Shawn Cross
 
+This week was a really long week. I had a ton of projects due all within a few days of each other but managed to find time to due all of them. The biggest problem that we had was trying to understand the IEEE document we are using to write up the design document and that really made it hard to get a lot of work done on this weeks assignment. However after talking to Kirsten I was able to get a pretty good understanding of what it was we were supposed to be doing. I was able to explain to my group what Kirsten had told me and we were really able to begin getting the document written up. We should be able to have the document done by the time we have our meeting with Nels and I have given Patti the heads up that I would be sending her the document in the morning to be signed so if all goes well we should be able to have it signed by everyone and turned in by the deadline. next week we are hoping to be able to get the progress report done on Sunday so that we can all focus on our finals for our other classes. 
+
 ### Griffin Gonsalves
 
 ### Paul Kwak
