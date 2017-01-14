@@ -1,1 +1,3 @@
 ###Griffin Gonsalves
+
+Now that winter term is officially underway, our development phase is being kicked off. We have begun the website setup, and have the source code necessary to run the base of the project. We have been scheduling meetings with our client for next week, and have reestablished regular communications between the team. Our next steps will be getting the preliminary site up and running so that we can begin the development of our key features. We hope to complete this over the weekend or early next week.
