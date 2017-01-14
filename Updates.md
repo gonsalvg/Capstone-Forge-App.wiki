@@ -17,3 +17,6 @@
 ### [Week 9](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Week-9-Blogs)
 
 ### [Week 10](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Week-10-Blogs)
+
+## Winter Term
+### [Week 1](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Winter-Week-1)
