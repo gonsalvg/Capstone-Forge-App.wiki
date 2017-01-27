@@ -5,3 +5,7 @@ This Week we started getting the website setup that we will be developing for ou
 ###Griffin Gonsalves
 
 During week 2 of our development phase, we made a transition to Heroku for our hosting service. This change delayed us slightly, but overall is for the better since we now have a server to push our project files to. During this week we reached out to our project sponsor at Autodesk, Patti Vrobel, to assist us in this setup. We also began planning our transition to our next phase of development on our schedule. Each of us spent time learning Git essentials for our machines, and set up so we could each push updates to the server. I have begun doing more investigation with project files and how we will navigate with multiple viewers active at once. Once we are able to test out key functions of the site I plan on beginning to update the site layout next week.
+
+###Paul Kwak
+
+We moved to Heroku instead of attempting to host on GitPages as Kean's code utilized Heroku as a base. We had several problems trying to get the page to work in general, several HTTPS vs HTTP issues as well as getting the correct credentials. After having solved this we began getting set up on the new Heroku environment specifically getting github as well as the Heroku app changes together. Next week we are set to have a meeting with Patti on Wednesday. Hopefully we can get any questions answered and deliver our progress. 
