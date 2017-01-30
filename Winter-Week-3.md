@@ -5,3 +5,7 @@ This week we had a chance to talk to Patti and Kean in a conference call. I actu
 ###Griffin Gonsalves
 
 Another week down, and things have begun to pick up more speed. We were able to meet again with our client and Kean Walmsley from Autodesk via conference call, and got heaps of useful information on the site and some guidance for our development. After setting up our upload pipeline for Heroku, I started planning out what some of the layout changes could be. I spent some time brushing up on node.js, and some of its useful features. At the beginning of next week I hope to begin pushing some changes to the site so that the layout will be adjusted and some other site features can be added later down the line. Additionally, we hope to have an updated development schedule early in the week.
+
+###Paul KWak
+
+We were able to meet with our client Patti as well as the creator of Vrok.it, Kean. We got some questions answered but I believe the bulk of our questions were going to come from Shawn, who wasn't able to make it til the end of the meeting. We got the site up working as it normally would additionally we have ways of increasing the number of models and also have ways to push updates to the site 100% setup. Getting authentication and permissions to use Autodesk resources is my job. So far I have a verified a way to get the proper redirect for authentication and now just need to begin using the users resources. My schedule for this week is a bit busier than normal, but I really hope to at least get A360 integration running with our site.
