@@ -30,3 +30,5 @@
 ### [Week 5](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Winter-Week-5)
 
 ### [Week 6](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Winter-Week-6)
+
+### [Week 7](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Winter-Week-7)
