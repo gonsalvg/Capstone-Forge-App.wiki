@@ -1,4 +1,4 @@
-###Shawn Cross
+### Shawn Cross
 This week we were finally able to get the authentication working on the website. It turns out that problem was really that we were just using the wrong version of node.js for the website. We needed to have the ability to use promises and node didn't have that capability before 0.12.x. Now I am currently trying to get the non-local file uploading working. I think I have been able to make some progress but I at a point where I am not quite sure what isn't working so I will be emailing Adam to see if he has any ideas as to what might be causing the problem. I hope to have this issue resolved early next week. I didn't have as much time this weekend to work on the project as I had hoped since I did have some other homework backing up that I needed to get done. I also plan to start working more with Griffin to try and get the UI changes done.  
 
 ###Paul Kwak
