@@ -1,3 +1,7 @@
 ### Paul Kwak
 
 This week Shawn and I got a second draft of the poster done. It has a nice breakdown of the functionality on the model viewer and I think its really important we have it on there. It also helps fill some space that we weren't sure how to fill. Hopefully after receiving feedback on the poster we also get tips on how to fill the client/team side of the poster. Next week I'll begin UI work since Griffin has implemented his changes. Other than that we have the scheduled meeting with the client this week and we'll have to keep working.
+
+### Shawn Cross
+
+This weeK during the conference call I was able to work with Kean to get one of the problems I was having solved. The issue was that we needed clear the viewer and re-initialize it before trying to use local files after having used a model from A360. I still am having a problem with viewing the A360 files on a phone but have found it has something to do getting the access token, I am hoping to have this solved by the end of the week. We were also able to get the rough draft of the poster finished as well. Overall I thought we got a good amount of stuff done and are very close to being finished with development of the project. I am also hoping to get some of the other small bug I have found fixed as well this week.
