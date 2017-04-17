@@ -1,0 +1,3 @@
+### Paul Kwak
+
+This week Shawn and I got a second draft of the poster done. It has a nice breakdown of the functionality on the model viewer and I think its really important we have it on there. It also helps fill some space that we weren't sure how to fill. Hopefully after receiving feedback on the poster we also get tips on how to fill the client/team side of the poster. Next week I'll begin UI work since Griffin has implemented his changes. Other than that we have the scheduled meeting with the client this week and we'll have to keep working.
