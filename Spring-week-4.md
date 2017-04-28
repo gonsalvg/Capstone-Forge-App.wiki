@@ -1,0 +1,3 @@
+### Shawn Cross
+
+I was able to work with Kean through Skype on Monday and resolve the final problem I was having with the website. I was able to make it so that you can now view any models that a user get from an A360 account on their phones. I have noticed that there are some things that are happening that I'm not sure are supposed to be. I will look into this further over the weekend and early next week. I will also contact Kean to see if this is normal behavior of the viewer API. We were able to finish the final draft of our poster this week and get it approved by Patti. We were also able to get our release forms filled out and turned in as well. We will be demoing our project today with Shivani and hopefully she agrees that all of our requirements have been met. 
