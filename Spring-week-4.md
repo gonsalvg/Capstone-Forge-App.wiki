@@ -5,3 +5,7 @@ I was able to work with Kean through Skype on Monday and resolve the final probl
 ### Paul Kwak
 
 This week we took the extra credit opportunity provided by Kirsten. We presented our poster and took criticism and gave a critique on the other groups poster. We got a lot of good feedback and used it to really change up our poster and make it less dense. We have a demo on Friday with Shivani to make sure our code works and Shawn just finished up so everything should be great. Lastly I fixed a rather large div that was creating an unnatural gap between logging in and the top of the site. There are tons of things due next week/over the course of this weekend but I think we have a good handle on things.
+
+### Griffin Gonsalves
+
+During Week 4 I spent the majority of my time making my final adjustments to the site, and like most of the changes I was able to make. I found a faster loading font from Google for the site that should also make some of the smaller text more readable. On top of that, I finished our team section for the main page, which should look nice for Expo. Also during this week, we were able to participate in a feedback session on our posters with another group, which helped us make our final changes to our plan. Last but not least there is still a fair amount of testing that we should do on the site, including making sure all of our pre-loaded models are functional and optimal for Expo. Other than the apparent things at hand such as testing our demo can be done during this time with the help from Autodesk.
