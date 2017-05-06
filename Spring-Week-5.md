@@ -4,4 +4,4 @@ This week I worked on getting my wired article done. I did my article on the wha
 
 ### Paul Kwak
 
-With a test to study for I didn't really do much for capstone, besides the Wired article. For the Wired article I found it was really easy to explain and since our product was a website my partner was about to actually try out the functions of the site and write a nice article. At first I was a little apprehensive about displaying our project, but seeing my partner curiosity over the different things the viewer did boosted my confidence that we'll have plenty to show at expo. Expo is slowly approaching so I'll be waiting for that.
+With a test to study for I didn't really do much for capstone, besides the Wired article. For the Wired article I found it was really easy to explain and since our product was a website my partner was about to actually try out the functions of the site and write a nice article. At first I was a little apprehensive about displaying our project, but seeing my partner's curiosity over the different things the viewer did boosted my confidence that we'll have plenty to show at expo. Expo is slowly approaching so I'll be waiting for that.
