@@ -5,3 +5,7 @@ This week I worked on getting my wired article done. I did my article on the wha
 ### Paul Kwak
 
 With a test to study for I didn't really do much for capstone, besides the Wired article. For the Wired article I found it was really easy to explain and since our product was a website my partner was about to actually try out the functions of the site and write a nice article. At first I was a little apprehensive about displaying our project, but seeing my partner's curiosity over the different things the viewer did boosted my confidence that we'll have plenty to show at expo. Expo is slowly approaching so I'll be waiting for that.
+
+### Griffin Gonsalves
+
+This week was a bit slower considering the code freeze on Monday, and from this term's midterm exams. I was able to practice my writing skills by writing a WIRED-styled review article for another group's project. I worked with a randomly chosen student from the class and spent some time interviewing him and learning more about his project and its development. Additionally, I think it was really good practice for Expo, where we will be giving similar explanations. Overall I think the assignment was helpful. Apart from all that, I still tried using the website more, and noted some more small errors that can be bumped into if the user isn't aware. I don't think it will affect anything during expo however, as people are unlikely to upload large models or unfamiliar file types. Looking ahead, I plan on continuing contact with Kean and Shawn to iron out any other problems before expo.
