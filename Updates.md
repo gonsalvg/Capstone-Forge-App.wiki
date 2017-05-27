@@ -53,3 +53,5 @@
 ### [Week 6](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Spring-Week-6)
 
 ### [Week 7](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Spring-Week-7)
+
+### [Week 8](https://github.com/gonsalvg/Capstone-Forge-App/wiki/Spring-Week-8)
