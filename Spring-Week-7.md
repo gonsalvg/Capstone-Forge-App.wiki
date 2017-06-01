@@ -1,2 +1,5 @@
 ### Shawn Cross
 This week is expo week. I have heard from Kean and the bugs do seem to be with the viewer API which means we really have no control over them. We were able to finish our progress report at the beginning of this week and then spent the rest of the week focused on getting ready for the expo. I was both nervous and excited for the expo since it is what we have been working toward all year. I think the expo went pretty well and we got a chance to talk to a lot of people and show off what we had built.
+
+### Paul Kwak
+Its time for expo, though at the time of writing this expo has already ended. Setup was relatively painless and we did our business. I was surprised by the amount of effort we had to put in just to get people to come and ask question. Of course, some people just wanted to read the poster. There was one guy who really liked the project and probably spent 10-20 minutes at our booth playing with the model viewer. Overall, it was a cool experience!
