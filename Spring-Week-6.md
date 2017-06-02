@@ -1,2 +1,5 @@
 ### Shawn Cross
 This week we were working on the last bugs that our web application has and I have emailed Kean about the problems with the buttons in the viewer not working and the stereo graphics not working as expected on the phone. We also are working on getting the progress report completed by Monday so a lot of our focus for this class is going into that. I am also going to make a demo video of our project this weekend for the progress report and to have playing at the expo. I didn't really run into any problems this week other than waiting to hear back from Kean about the bug we have with the API. 
+
+### Paul Kwak 
+I made sure to have the video running properly on my laptop in preparation for when we would have it up on Expo. Other than that it was just bug fixing small items and making sure that the site would work. Later I'll be working on getting our report ready for Patti and the Forge team. Hopefully expo goes well!
