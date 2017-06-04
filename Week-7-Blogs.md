@@ -1,8 +1,11 @@
-###Griffin Gonsalves
+### Griffin Gonsalves
+
 With having our first version of our requirements doc out for feedback, we are finally able to look back and make adjustments that will help our development process. From feedback we found some components that we need to include in the final document. We would need to authenticate the app with autodesk's API in order to allow for autodesk users to log in to our web app, and use their cloud files. This is required for using the model derivative API and the data management API, so we made sure to update our document. We also included our Gantt Chart, which features our major goals, components and estimated time frames for our completion. We began our Technology Review earlier in the week as well, deciding our components we will be responsible for and some ideas we had for the document. I think our technology review is fairly straightforward, and will help us see any other technologies we haven't considered yet.
 
-###Shawn Cross
+### Shawn Cross
+
 This week we were able to finish a draft of our requirements document and get feedback from Nels about the changes that we should make to it. One of the biggest suggestions he had was to be more detailed in the description of our functional requirements. We were also able to get ahold of our client Patti this week and should be having a conference call with everyone sometime next week. I believe that this call will be very helpful and we will be able to get a lot of our questions and concerns answered. This week we have also started our tech reviews which is an individual assignment which is meant to help us to find which technologies will best work for our project. Next week we should have these tech reviews done and turned in. I also hope that next week we will be able to get a jump start on the design document and clear up anything we are still unsure of for this project. I don't think we ran into to many problems this week. We were having some trouble with the formatting of our latex file but after talking to Nels we realized that we were just making it harder than it needed to be. 
 
-###Paul Kwak
+### Paul Kwak
+
 Being sick for most of this week I was unable to do as much as I was very sick. I was able to create a much nicer Gantt Chart from the draft we made last week. Due to my sickness I wasn't able to meet with Nels or my groupmates, we do have our assignments for the tech review so I will be working on that to have done for next week. Patti is trying to get a meeting setup with all the current members together so we can have a sit down call and work out questions and clarifications. I'll be working hard to make up for the work I wasn't able to do this week with the last of the documentation coming up in the last weeks of the term.
