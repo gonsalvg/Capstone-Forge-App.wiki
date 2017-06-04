@@ -1,7 +1,10 @@
-##Shawn Cross
+## Shawn Cross
+
 In the coming week we are hoping to get a chance to have a conference call with our client get the last of the questions we have about the project answered. We are also planning to have the requirements document finished, reviewed, and signed by our client. I aslo believe that we will be starting our tech reviews so I hope to get started on that as well. We were able to get most of our requirements document finished this week with a few more things to do once we are able to talk to our client. I also feel like this week we really started working together as a team a lot better. The biggest dificulty that we ran into this week was not being able to meet with our client and have our the last few questions we had about the functional requirements answered. however even without talking to our client we were able to get a lot of the document filled out. 
 
-##Paul Kwak
+## Paul Kwak
+
 This week were not able to meet with our client. However, instead we plan to meet with them hopefully with our TA Nels if possible to help clarify some details. I believe there were a couple issues with pushing to the github that happened we resolved those quickly. We met together on last Friday work on the Requirements document and this week filled in more details. However, it seems we will need more time to finish out the Requirements document. There are tons of sections that aren't quite clear and may or may not apply to our project. Furthermore, more details have to be expanded upon by our clients. While we have a Gantt Chart Template we will probably try to fill that out next week along with finishing the requirements document. 
-##Griffin Gonsalves
+## Griffin Gonsalves
+
 This week I spent a good amount of time editing the requirements document in Latex, fixing and adjusting our format and content based on feedback from Tuesday's lecture. We made more changes Thursday and Friday, and we are picking up some steam! Hopefully once we we complete more of the document we will also be able to complete our Gantt Chart we began. We wanted to meet with our client this week, but are still awaiting a response. Overall, we have a better idea of some of the tangible requirements we would like to pursue which has helped bring a bit more cohesiveness to our project. By next week I hope that we have reached out to our client for additional guidance on the project and our requirements.
