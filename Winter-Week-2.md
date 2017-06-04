@@ -1,11 +1,11 @@
-###Shawn Cross
+### Shawn Cross
 
 This Week we started getting the website setup that we will be developing for our project. This turned out to be a little harder than we had initially thought that it was going to be. We originally wanted to use github pages to host the site but that didn't work since the site needed a server to properly run. We then decided to use heroku to host the site which worked since it was free as well. After getting that installed as well as node.js we got the website deployed and partially working. After emailing Kean I found that we still needed to get our credentials from Autodesk and swap them out in code. After I did that the site began correctly working. We still need to get some sample files from Patti so that we can use them for testing while we develop the site more. Next week we will be having a conference call with Patti on Tuesday. I also plan to begin developing my parts of the project. I will start with the file uploads and trying to get that working well by the end of the week. 
 
-###Griffin Gonsalves
+### Griffin Gonsalves
 
 During week 2 of our development phase, we made a transition to Heroku for our hosting service. This change delayed us slightly, but overall is for the better since we now have a server to push our project files to. During this week we reached out to our project sponsor at Autodesk, Patti Vrobel, to assist us in this setup. We also began planning our transition to our next phase of development on our schedule. Each of us spent time learning Git essentials for our machines, and set up so we could each push updates to the server. I have begun doing more investigation with project files and how we will navigate with multiple viewers active at once. Once we are able to test out key functions of the site I plan on beginning to update the site layout next week.
 
-###Paul Kwak
+### Paul Kwak
 
 We moved to Heroku instead of attempting to host on GitPages as Kean's code utilized Heroku as a base. We had several problems trying to get the page to work in general, several HTTPS vs HTTP issues as well as getting the correct credentials. After having solved this we began getting set up on the new Heroku environment specifically getting github as well as the Heroku app changes together. Next week we are set to have a meeting with Patti on Wednesday. Hopefully we can get any questions answered and deliver our progress. 
